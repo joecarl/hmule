@@ -1,0 +1,19 @@
+{
+	"name": "hmule",
+	"version": "0.1.0",
+	"main": "dist/index.js",
+	"scripts": {
+		"start": "tsx src/index.ts",
+		"build": "tsc",
+		"dev": "tsx watch src/index.ts"
+	},
+	"dependencies": {
+		"better-sqlite3": "^12.6.2"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "^7.6.13",	
+		"@types/node": "^24.0.0",		
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3"
+	}
+}
